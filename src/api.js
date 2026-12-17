@@ -64,7 +64,16 @@ const adminApi = {
     api.put(`/system/settings`, settings),
 
   getAuditLogs: (query, page = 0, size = 10) =>
-    api.get(`/audit-logs?query=${query || ''}&page=${page}&size=${size}`)
+    api.get(`/audit-logs?query=${query || ''}&page=${page}&size=${size}`),
+
+  getDeletionRequests: () =>
+    api.get(`/deletion-requests`),
+
+  approveDeletionRequest: (id) =>
+    api.post(`/deletion-requests/${id}/approve`),
+
+  rejectDeletionRequest: (id) =>
+    api.post(`/deletion-requests/${id}/reject`)
 };
 
 export default adminApi;

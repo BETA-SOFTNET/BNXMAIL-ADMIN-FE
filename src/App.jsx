@@ -7,6 +7,7 @@ import Users from './pages/Users';
 import SystemControls from './pages/SystemControls';
 import AuditLogs from './pages/AuditLogs';
 import AbuseCases from './pages/AbuseCases';
+import DeletionRequests from './pages/DeletionRequests';
 
 function App() {
   return (
@@ -23,6 +24,7 @@ function App() {
           <Route path="system-controls" element={<SystemControls />} />
           <Route path="apps" element={<div className="p-6">OAuth Apps Coming Soon</div>} />
           <Route path="audit-logs" element={<AuditLogs />} />
+          <Route path="deletion-requests" element={<DeletionRequests />} />
         </Route>
       </Routes>
     </BrowserRouter>
